@@ -1,0 +1,27 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "new:poison_wyvern_chestplate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "A A",
+      "AAA",
+      "BBB"
+    ],
+    "key": {
+      "A": {
+        "item": "new:poison_wyvern_escame"
+      },
+      "B": {
+        "item": "new:wyvern_below_scale"
+      }
+    },
+    "result": {
+      "item": "new:poison_wyvern_chestplate"
+    }
+  }
+}

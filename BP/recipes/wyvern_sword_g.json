@@ -1,0 +1,30 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "new:wyvern_sword_g"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "  H",
+      "BH ",
+      "AB "
+    ],
+    "key": {
+      "H": {
+        "item": "new:wyvern_horns"
+      },
+      "B": {
+        "item": "new:ground_wyvern_escame"
+      },
+      "A": {
+        "item": "new:wyvern_bone"
+      }
+    },
+    "result": {
+      "item": "new:wyvern_sword"
+    }
+  }
+}

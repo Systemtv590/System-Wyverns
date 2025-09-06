@@ -1,0 +1,65 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.wyvern_fly": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"is_riding": "query.has_rider && query.is_pregnant && !query.is_on_ground"
+						},
+						{
+							"not_is_riding": "!query.is_pregnant || !query.has_rider || query.is_on_ground"
+						}
+					]
+				},
+				"is_riding": {
+					"transitions": [
+						{
+							"default": "1.0"
+						}
+					],
+					"on_entry": [
+						"/title @p[r=4] actionbar §bTip: §6To fly Press the jump button.",
+						"/tag @p[r=4] add mount",
+						"@s new:wyvern_can_fly",
+						"/effect @s slow_falling 1 255 true",
+						"/effect @s speed 1 10 true"
+					]
+				},
+				"not_is_riding": {
+					"transitions": [
+						{
+							"default": "1.0"
+						}
+					],
+					"on_entry": [
+						"@s new:wyvern_not_can_fly",
+						"/tag @p[r=4] remove mount"
+					]
+				}
+			}
+		},
+		"controller.animation.death_loop": {
+			"states": {
+				"default": {
+					"transitions": [
+						{
+							"death_loop": "q.is_stackable"
+						}
+					]
+				},
+				"death_loop": {
+					"transitions": [
+						{
+							"default": "1.0"
+						}
+					],
+					"on_entry": [
+						"@s wyvern_death_loop"
+					]
+				}
+			}
+		}
+	}
+}

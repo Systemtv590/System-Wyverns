@@ -1,0 +1,48 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:attachable": {
+		"description": {
+			"identifier": "new:ground_wyvern_shield",
+			"materials": {
+				"default": "entity_alphatest",
+				"enchanted": "entity_alphatest_glint"
+			},
+			"textures": {
+				"default": "textures/shields/ground_wyvern_shield",
+				"enchanted": "textures/misc/enchanted_item_glint"
+			},
+			"geometry": {
+				"default": "geometry.wyvern_shield",
+				"offhand": "geometry.wyvern_shield_off"
+			},
+			"render_controllers": [
+				{"controller.render.mshield": "c.item_slot == 'main_hand'"},
+				{"controller.render.offhand": "c.item_slot == 'off_hand'"}
+			],
+			"animations": {
+				"mainhand.thierd_person.block": "animation.wyvern_shield.thierd_person.block",
+				"mainhand.first_person.block": "animation.wyvern_shield.first_person.block",
+				"mainhand.first_person": "animation.wyvern_shield.first_person",
+				"mainhand.thierd_person": "animation.wyvern_shield.thierd_person",
+
+				"offhand.thierd_person.block": "animation.wyvern_shield.thierd_person.block_offhand",
+				"offhand.first_person.block": "animation.wyvern_shield.first_person.block_offhand",
+				"offhand.first_person": "animation.wyvern_shield.first_person_offhand",
+				"offhand.thierd_person": "animation.wyvern_shield.thierd_person_offhand"
+			},
+			"scripts": {
+				"animate": [
+					{"mainhand.thierd_person.block": "!c.is_first_person && c.item_slot == 'main_hand' && q.is_item_name_any('slot.weapon.mainhand', 'new:ground_wyvern_shield') && query.is_sneaking && !query.equipped_item_any_tag('slot.weapon.offhand', 'new:shield_wyvern')"},
+					{"mainhand.first_person.block": "c.is_first_person && c.item_slot == 'main_hand' && q.is_item_name_any('slot.weapon.mainhand', 'new:ground_wyvern_shield') && query.is_sneaking && !query.equipped_item_any_tag('slot.weapon.offhand', 'new:shield_wyvern')"},
+					{"mainhand.first_person": "c.is_first_person && c.item_slot == 'main_hand' && q.is_item_name_any('slot.weapon.mainhand', 'new:ground_wyvern_shield') && (!query.is_sneaking || q.is_item_name_any('slot.weapon.offhand', 'new:ground_wyvern_shield'))"},
+					{"mainhand.thierd_person": "!c.is_first_person && c.item_slot == 'main_hand' && q.is_item_name_any('slot.weapon.mainhand', 'new:ground_wyvern_shield') && (!query.is_sneaking || q.is_item_name_any('slot.weapon.offhand', 'new:ground_wyvern_shield'))"},
+
+					{"offhand.thierd_person.block": "!c.is_first_person && c.item_slot == 'off_hand' && q.is_item_name_any('slot.weapon.offhand', 'new:ground_wyvern_shield') && query.is_sneaking"},
+					{"offhand.first_person.block": "c.is_first_person && c.item_slot == 'off_hand' && q.is_item_name_any('slot.weapon.offhand', 'new:ground_wyvern_shield') && query.is_sneaking"},
+					{"offhand.first_person": "c.is_first_person && c.item_slot == 'off_hand' && q.is_item_name_any('slot.weapon.offhand', 'new:ground_wyvern_shield') && !query.is_sneaking"},
+					{"offhand.thierd_person": "!c.is_first_person && c.item_slot == 'off_hand' && q.is_item_name_any('slot.weapon.offhand', 'new:ground_wyvern_shield') && !query.is_sneaking"}
+				]
+			}
+		}
+	}
+}

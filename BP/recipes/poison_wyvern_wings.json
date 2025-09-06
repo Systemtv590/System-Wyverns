@@ -1,0 +1,27 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "new:poison_wyvern_wings"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "BBB",
+      "SSB",
+      " SS"
+    ],
+    "key": {
+      "S": {
+        "item": "new:poison_wyvern_membrane"
+      },
+      "B": {
+        "item": "new:poison_wyvern_escame"
+      }
+    },
+    "result": {
+      "item": "new:poison_wyvern_wings"
+    }
+  }
+}

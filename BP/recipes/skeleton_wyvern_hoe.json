@@ -1,0 +1,30 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+    "identifier": "new:skeleton_wyvern_hoe"
+    },
+
+    
+    "tags": [ "crafting_table" ],
+    "pattern": [
+      "HHB",
+      " AH",
+      "A  "
+    ],
+    "key": {
+      "H": {
+        "item": "new:wyvern_horns"
+      },
+      "B": {
+        "item": "new:wyvern_bones"
+      },
+      "A": {
+        "item": "new:wyvern_bone"
+      }
+    },
+    "result": {
+      "item": "new:skeleton_wyvern_hoe"
+    }
+  }
+}

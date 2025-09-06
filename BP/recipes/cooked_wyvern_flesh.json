@@ -1,0 +1,11 @@
+{
+    "format_version": "1.17.41",
+    "minecraft:recipe_furnace": {
+        "description": {
+            "identifier": "new:cooked_wyvern_flesh"
+        },
+        "tags": ["soul_campfire", "campfire", "furnace", "smoker"],
+        "input": "new:wyvern_flesh",
+        "output": "new:cooked_wyvern_flesh"
+    }
+}

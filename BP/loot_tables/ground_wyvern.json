@@ -1,0 +1,145 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.2
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:ground_wyvern_membrane"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.4
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:ground_wyvern_heart"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.4
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:ground_wyvern_eye"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 4,
+        "max": 12
+      },
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:wyvern_flesh"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.3
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:wyvern_claws"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.1
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:ground_egg"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 3,
+        "max": 5
+      },
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.8
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:ground_wyvern_escame"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 1,
+        "max": 3
+      },
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.8
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:wyvern_below_scale"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 1,
+        "max": 3
+      },
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.8
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "new:wyvern_horns"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.Armor",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 5,
+				"visible_bounds_height": 4,
+				"visible_bounds_offset": [0, 1, 0]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "Wings",
+					"parent": "body",
+					"pivot": [0, 17, -1]
+				},
+				{
+					"name": "WingA",
+					"parent": "Wings",
+					"pivot": [-1, 18, -0.5],
+					"rotation": [0, 15, -35],
+					"cubes": [
+						{"origin": [-11, 17, -1], "size": [10, 2, 1], "inflate": 0.25, "uv": [66, 3]},
+						{"origin": [-14, 13, -0.45], "size": [9, 4, 0], "uv": [52, 33]}
+					]
+				},
+				{
+					"name": "WAA",
+					"parent": "WingA",
+					"pivot": [-10, 18, -0.5],
+					"rotation": [0, 0, 75],
+					"cubes": [
+						{"origin": [-23, 17, -1], "size": [13, 2, 1], "inflate": 0.12, "uv": [56, 22]},
+						{"origin": [-21, 9, -0.505], "size": [13, 8, 0], "uv": [48, 25]}
+					]
+				},
+				{
+					"name": "WAB",
+					"parent": "WAA",
+					"pivot": [-23, 19, -0.5],
+					"rotation": [0, 0, -55],
+					"cubes": [
+						{"origin": [-33, 17, -1], "size": [10, 2, 1], "uv": [66, 0]},
+						{"origin": [-38, 10, -0.5], "size": [16, 7, 0], "uv": [22, 0]}
+					]
+				},
+				{
+					"name": "WAC",
+					"parent": "WAA",
+					"pivot": [-23, 18, -0.5],
+					"rotation": [0, 0, -135],
+					"cubes": [
+						{"origin": [-33, 17, -1], "size": [10, 2, 1], "uv": [66, 0]}
+					]
+				},
+				{
+					"name": "WingB",
+					"parent": "Wings",
+					"pivot": [1, 18, -0.5],
+					"rotation": [0, -15, 35],
+					"cubes": [
+						{"origin": [1, 17, -1], "size": [10, 2, 1], "inflate": 0.25, "uv": [66, 3], "mirror": true},
+						{"origin": [5, 13, -0.45], "size": [9, 4, 0], "uv": [52, 33], "mirror": true}
+					]
+				},
+				{
+					"name": "WBA",
+					"parent": "WingB",
+					"pivot": [10, 18, -0.5],
+					"rotation": [0, 0, -75],
+					"cubes": [
+						{"origin": [10, 17, -1], "size": [13, 2, 1], "inflate": 0.12, "uv": [56, 22], "mirror": true},
+						{"origin": [8, 9, -0.505], "size": [13, 8, 0], "uv": [48, 25], "mirror": true}
+					]
+				},
+				{
+					"name": "WBB",
+					"parent": "WBA",
+					"pivot": [23, 19, -0.5],
+					"rotation": [0, 0, 60],
+					"cubes": [
+						{"origin": [23, 17, -1], "size": [10, 2, 1], "uv": [66, 0], "mirror": true},
+						{"origin": [22, 10, -0.5], "size": [16, 7, 0], "uv": [22, 0], "mirror": true}
+					]
+				},
+				{
+					"name": "WBC",
+					"parent": "WBA",
+					"pivot": [23, 18, -0.5],
+					"rotation": [0, 0, 135],
+					"cubes": [
+						{"origin": [23, 17, -1], "size": [10, 2, 1], "uv": [66, 0], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

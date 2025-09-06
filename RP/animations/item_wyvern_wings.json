@@ -1,0 +1,24 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.player.wyvern_wings_item.first_person": {
+			"loop": true,
+			"bones": {
+				"rightItem": {
+					"rotation": ["c.is_first_person ? 30 : 0", "c.is_first_person ? -120 : 0", "c.is_first_person ? -60 : 0"],
+					"position": [" c.is_first_person ? -3 : 0", "c.is_first_person ? 0 : 0", "c.is_first_person ? -2 : 0"]
+				}
+			}
+		},
+		"animation.player.wyvern_wings_item.tp": {
+			"loop": true,
+			"bones": {
+				"rightitem": {
+					"position": [0, -2, -5],
+					"rotation": [-180, 0, -80],
+					"scale": 0.75
+				}
+			}
+		}
+	}
+}

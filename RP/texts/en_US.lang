@@ -1,0 +1,193 @@
+item.spawn_egg.entity.new:ice_wyvern.name=Ice Wyvern
+item.spawn_egg.entity.new:fire_wyvern.name=Fire Wyvern
+item.spawn_egg.entity.new:ender_wyvern.name=Ender Wyvern
+item.spawn_egg.entity.new:ground_wyvern.name=Ground Wyvern
+item.spawn_egg.entity.new:poison_wyvern.name=Poison Wyvern
+item.spawn_egg.entity.new:wither_wyvern.name=Wither Wyvern
+
+
+item.new:wyvern_bone_fragment=Wyvern Bone Fragment
+item.new:fire_wyvern_arrow=Fire Wyvern Arrow
+item.new:bone_wyvern_arrow=Bone Wyvern Arrow
+item.new:ice_wyvern_arrow=Ice Wyvern Arrow
+item.new:ground_wyvern_arrow=Ground Wyvern Arrow
+item.new:wither_wyvern_arrow=Wither Wyvern Arrow
+item.new:poison_wyvern_arrow=Poison Wyvern Arrow
+
+item.new:wyvern_claws=Wyvern Claws~LINEBREAK~~LINEBREAK~§9+4 Attack Damage when~LINEBREAK~equipped on your Wyvern.
+item.new:diamond_wyvern_claws=Diamond Wyvern Claws~LINEBREAK~~LINEBREAK~§9+10 Attack Damage when~LINEBREAK~equipped on your Wyvern.
+item.new:iron_wyvern_claws=Iron Wyvern Claws~LINEBREAK~~LINEBREAK~§9+8 Attack Damage when~LINEBREAK~equipped on your Wyvern.
+item.new:gold_wyvern_claws=Gold Wyvern Claws~LINEBREAK~~LINEBREAK~§9+6 Attack Damage when~LINEBREAK~equipped on your Wyvern.
+item.new:netherite_wyvern_claws=Netherite Wyvern Claws~LINEBREAK~~LINEBREAK~§9+16 Attack Damage when~LINEBREAK~equipped on your Wyvern.
+
+
+item.new:fire_wyvern_shield=Fire Wyvern Shield~LINEBREAK~~LINEBREAK~§9Burns when hit
+item.new:poison_wyvern_shield=Poison Wyvern Shield~LINEBREAK~~LINEBREAK~§9Poisons when hit
+item.new:ice_wyvern_shield=Ice Wyvern Shield~LINEBREAK~~LINEBREAK~§9Slows when hit
+item.new:ground_wyvern_shield=Ground Wyvern Shield~LINEBREAK~~LINEBREAK~§9Damage when hit
+item.new:ender_wyvern_shield=Ender Wyvern Shield~LINEBREAK~~LINEBREAK~§9Teleports when hit
+item.new:wither_wyvern_shield=Wither Wyvern Shield~LINEBREAK~~LINEBREAK~§9Withers when hit
+
+
+item.new:fire_wyvern_membrane=Fire Wyvern Membrane
+item.new:ender_wyvern_membrane=Ender Wyvern Membrane
+item.new:wither_wyvern_membrane=Wither Wyvern Membrane
+item.new:ice_wyvern_membrane=Ice Wyvern Membrane
+item.new:poison_wyvern_membrane=Poison Wyvern Membrane
+item.new:ground_wyvern_membrane=Ground Wyvern Membrane
+item.new:wyvern_flesh=Wyvern Flesh §6+2.5
+item.new:cooked_wyvern_flesh=Wyvern Cooked Flesh §6+6
+item.new:fire_wyvern_wings=Fire Wyvern Wings~LINEBREAK~~LINEBREAK~§9It allows the player to fly~LINEBREAK~§7Place in the offhand.
+item.new:ender_wyvern_wings=Ender Wyvern Wings~LINEBREAK~~LINEBREAK~§9It allows the player to fly~LINEBREAK~§7Place in the offhand.
+item.new:wither_wyvern_wings=Wither Wyvern Wings~LINEBREAK~~LINEBREAK~§9It allows the player to fly~LINEBREAK~§7Place in the offhand.
+item.new:poison_wyvern_wings=Poison Wyvern Wings~LINEBREAK~~LINEBREAK~§9It allows the player to fly~LINEBREAK~§7Place in the offhand.
+item.new:ice_wyvern_wings=Ice Wyvern Wings~LINEBREAK~~LINEBREAK~§9It allows the player to fly~LINEBREAK~§7Place in the offhand.
+item.new:ground_wyvern_wings=Ground Wyvern Wings~LINEBREAK~~LINEBREAK~§9It allows the player to fly~LINEBREAK~§7Place in the offhand.
+item.new:fire_wyvern_heart=Fire Wyvern Heart
+item.new:ender_wyvern_heart=Ender Wyvern Heart
+item.new:ground_wyvern_heart=Ground Wyvern Heart
+item.new:ice_wyvern_heart=Ice Wyvern Heart
+item.new:poison_wyvern_heart=Poison Wyvern Heart
+item.new:wither_wyvern_heart=Wither Wyvern Heart
+item.new:fire_wyvern_bow=Fire Wyvern Bow
+item.new:bone_wyvern_bow=Bone Wyvern Bow
+
+item.new:skeleton_wyvern_sword=Skeleton Wyvern Sword
+item.new:skeleton_wyvern_hoe=Skeleton Wyvern Hoe
+item.new:wyvern_sword=Wyvern Sword
+
+
+item.new:wyvern_below_scale=Wyvern Below Scale
+item.new:wyvern_horns=Wyvern Horns
+
+
+item.new:skeleton_wyvern_boots=Skeleton Wyvern Boots
+item.new:skeleton_wyvern_chestplate=Skeleton Wyvern Chestplate
+item.new:skeleton_wyvern_leggings=Skeleton Wyvern Leggings
+item.new:skeleton_wyvern_helmet=Skeleton Wyvern Head
+
+entity.new:ice_wyvern.name=Ice Wyvern
+entity.new:fire_wyvern.name=Fire Wyvern
+entity.new:ender_wyvern.name=Ender Wyvern
+entity.new:ground_wyvern.name=Ground Wyvern
+entity.new:poison_wyvern.name=Poison Wyvern
+entity.new:wither_wyvern.name=Wither Wyvern
+
+
+
+item.spawn_egg.entity.new:ice_wyvern_egg.name=Ice Wyvern Egg
+item.spawn_egg.entity.new:fire_wyvern_egg.name=Fire Wyvern Egg
+item.spawn_egg.entity.new:ender_wyvern_egg.name=Ender Wyvern Egg
+item.spawn_egg.entity.new:ground_wyvern_egg.name=Ground Wyvern Egg
+item.spawn_egg.entity.new:poison_wyvern_egg.name=Poison Wyvern Egg
+item.spawn_egg.entity.new:wither_wyvern_egg.name=Wither Wyvern Egg
+
+
+item.new:ice_egg=Ice Wyvern Egg
+item.new:fire_egg=Fire Wyvern Egg
+item.new:ender_egg=Ender Wyvern Egg
+item.new:ground_egg=Ground Wyvern Egg
+item.new:poison_egg=Poison Wyvern Egg
+item.new:wither_egg=Wither Wyvern Egg
+
+
+item.new:meat=Wyvern Meat~LINEBREAK~§9It is used to tame wyverns.
+item.new:wyvern_bone=Wyvern Bone
+item.new:wyvern_saddle=Wyvern Saddle
+
+item.new:wither_wyvern_fang=Wither Wyvern Fang
+item.new:poison_wyvern_fang=Poison Wyvern Fang
+item.new:ice_wyvern_fang=Ice Wyvern Fang
+item.new:ender_wyvern_eye=Ender Wyvern Eye
+item.new:fire_wyvern_eye=Fire Wyvern Eye
+item.new:ground_wyvern_eye=Ground Wyvern Eye
+item.new:ice_wyvern_eye=Ice Wyvern Eye
+item.new:wither_wyvern_eye=Wither Wyvern Eye
+item.new:poison_wyvern_eye=Poison Wyvern Eye
+item.new:ender_wyvern_wand=Ender Wyvern Wand~LINEBREAK~~LINEBREAK~§9Throw the projectile~LINEBREAK~of the Ender Wyvern.
+item.new:fire_wyvern_wand=Fire Wyvern Wand~LINEBREAK~~LINEBREAK~§9Throw the projectile~LINEBREAK~of the Fire Wyvern.
+item.new:ground_wyvern_wand=Ground Wyvern Wand~LINEBREAK~~LINEBREAK~§9Throw the projectile~LINEBREAK~of the Ground Wyvern.
+item.new:ice_wyvern_wand=Ice Wyvern Wand~LINEBREAK~~LINEBREAK~§9Throw the projectile~LINEBREAK~of the Ice Wyvern.
+item.new:poison_wyvern_wand=Poison Wyvern Wand~LINEBREAK~~LINEBREAK~§9Throw the projectile~LINEBREAK~of the Poison Wyvern.
+item.new:wither_wyvern_wand=Wither Wyvern Wand~LINEBREAK~~LINEBREAK~§9Throw the projectile~LINEBREAK~of the Wither Wyvern.
+item.new:ice_wyvern_dagger=Ice Wyvern Dagger~LINEBREAK~§9Ice Aspect
+item.new:poison_wyvern_dagger=Poison Wyvern Dagger~LINEBREAK~§9Poison Effect
+item.new:wither_wyvern_dagger=Wither Wyvern Dagger~LINEBREAK~§9Wither Effect
+item.new:fire_essence=Fire Essence~LINEBREAK~~LINEBREAK~§9Fire Resistance V
+
+
+item.new:potion_wyvern_slayer=Wyvern Slayer Potion~LINEBREAK~~LINEBREAK~§9Fire Resistance V~LINEBREAK~§9Resistance V~LINEBREAK~§9Night Vision V~LINEBREAK~§9Speed II
+
+
+item.new:wyvern_bone_hoe=Wyvern Bone Hoe
+item.new:wyvern_bone_shovel=Wyvern Bone Shovel
+item.new:wyvern_bone_pickaxe=Wyvern Bone Pickaxe
+item.new:wyvern_bone_axe=Wyvern Bone Axe
+item.new:wyvern_bone_sword=Wyvern Bone Sword
+
+
+
+
+item.new:netherite_wyvern_armor=Netherite Wyvern Armor~LINEBREAK~~LINEBREAK~§9Resistance Effect V
+item.new:diamond_wyvern_armor=Diamond Wyvern Armor~LINEBREAK~~LINEBREAK~§9Resistance Effect IV
+item.new:iron_wyvern_armor=Iron Wyvern Armor~LINEBREAK~~LINEBREAK~§9Resistance Effect III
+item.new:gold_wyvern_armor=Gold Wyvern Armor~LINEBREAK~~LINEBREAK~§9Resistance Effect II
+item.new:leather_wyvern_armor=Leather Wyvern Armor~LINEBREAK~~LINEBREAK~§9Resistance Effect I
+item.new:wyvern_skull=Wyvern Skull
+item.new:wyvern_bones=Wyvern Bones
+
+item.new:ice_wyvern_boots=Ice Wyvern Boots
+item.new:ice_wyvern_chestplate=Ice Wyvern Chestplate
+item.new:ice_wyvern_leggings=Ice Wyvern Leggings
+item.new:ice_wyvern_helmet=Ice Wyvern Head
+
+item.new:fire_wyvern_boots=Fire Wyvern Boots
+item.new:fire_wyvern_chestplate=Fire Wyvern Chestplate
+item.new:fire_wyvern_leggings=Fire Wyvern Leggings
+item.new:fire_wyvern_helmet=Fire Wyvern Head
+
+item.new:wither_wyvern_boots=Wither Wyvern Boots
+item.new:wither_wyvern_chestplate=Wither Wyvern Chestplate
+item.new:wither_wyvern_leggings=Wither Wyvern Leggings
+item.new:wither_wyvern_helmet=Wither Wyvern Head
+
+item.new:ground_wyvern_boots=Ground Wyvern Boots
+item.new:ground_wyvern_chestplate=Ground Wyvern Chestplate
+item.new:ground_wyvern_leggings=Ground Wyvern Leggings
+item.new:ground_wyvern_helmet=Ground Wyvern Head
+
+item.new:poison_wyvern_boots=Poison Wyvern Boots
+item.new:poison_wyvern_chestplate=Poison Wyvern Chestplate
+item.new:poison_wyvern_leggings=Poison Wyvern Leggings
+item.new:poison_wyvern_helmet=Poison Wyvern Head
+
+item.new:ender_wyvern_boots=Ender Wyvern Boots
+item.new:ender_wyvern_chestplate=Ender Wyvern Chestplate
+item.new:ender_wyvern_leggings=Ender Wyvern Leggings
+item.new:ender_wyvern_helmet=Ender Wyvern Head
+
+
+item.new:ender_wyvern_escame=Ender Wyvern Scale
+item.new:fire_wyvern_escame=Fire Wyvern Scale
+item.new:ground_wyvern_escame=Ground Wyvern Scale
+item.new:wither_wyvern_escame=Wither Wyvern Scale
+item.new:ice_wyvern_escame=Ice Wyvern Scale
+item.new:poison_wyvern_escame=Poison Wyvern Scale
+
+
+
+entity.new:ice_wyvern_egg.name=Ice Wyvern Egg
+entity.new:fire_wyvern_egg.name=Fire Wyvern Egg
+entity.new:ender_wyvern_egg.name=Ender Wyvern Egg
+entity.new:ground_wyvern_egg.name=Ground Wyvern Egg
+entity.new:poison_wyvern_egg.name=Poison Wyvern Egg
+entity.new:wither_wyvern_egg.name=Wither Wyvern Egg
+
+
+
+action.hint.exit.new:ice_wyvern=Ice Wyvern
+action.hint.exit.new:fire_wyvern=Fire Wyvern
+action.hint.exit.new:poison_wyvern=Poison Wyvern
+action.hint.exit.new:fire_wyvern=Fire Wyvern
+action.hint.exit.new:wither_wyvern=Wither Wyvern
+action.hint.exit.new:ground_wyvern=Ground Wyvern

@@ -1,0 +1,27 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "new:skeleton_wyvern_leggings"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ABA",
+      "B B",
+      "B B"
+    ],
+    "key": {
+      "A": {
+        "item": "new:wyvern_bone"
+      },
+      "B": {
+        "item": "new:wyvern_bones"
+      }
+    },
+    "result": {
+      "item": "new:skeleton_wyvern_leggings"
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.skeleton_wyvern_helmet",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 7,
+				"visible_bounds_height": 11,
+				"visible_bounds_offset": [0, 3.5, 0]
+			},
+			"bones": [
+				{
+					"name": "head",
+					"pivot": [0, 24, 0],
+					"cubes": [
+						{"origin": [-4.1215, 23.9985, -4.1215], "size": [8.243, 8.243, 8.243], "inflate": 0.05, "uv": [0, 16]},
+						{"origin": [-4.1275, 23.9925, -4.1275], "size": [8.255, 8.255, 8.255], "inflate": 0.25, "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "HelmetDecor",
+					"parent": "head",
+					"pivot": [0, 28.12, -6.18]
+				},
+				{
+					"name": "DecorA",
+					"parent": "HelmetDecor",
+					"pivot": [0, 28.12, -6.18],
+					"rotation": [25, 0, 0]
+				},
+				{
+					"name": "HDA",
+					"parent": "DecorA",
+					"pivot": [0, 28.12, -6.18],
+					"rotation": [0, -20, 0]
+				},
+				{
+					"name": "bone",
+					"parent": "HDA",
+					"pivot": [0, 27.09, -6.18],
+					"cubes": [
+						{"origin": [0, 27.09, -6.18], "size": [5.15, 3.09, 2.06], "uv": [80, 64]},
+						{"origin": [5.15, 28.12, -6.18], "size": [3.09, 2.06, 1.03], "uv": [44, 71]}
+					]
+				},
+				{
+					"name": "HDB",
+					"parent": "DecorA",
+					"pivot": [0, 27.09, -6.18],
+					"rotation": [0, 20, 0],
+					"cubes": [
+						{"origin": [-5.15, 27.09, -6.18], "size": [5.15, 3.09, 2.06], "uv": [74, 26]},
+						{"origin": [-8.24, 28.12, -6.18], "size": [3.09, 2.06, 1.03], "uv": [70, 16]}
+					]
+				},
+				{
+					"name": "DecorB",
+					"parent": "HelmetDecor",
+					"pivot": [0, 26.06, -5.665],
+					"rotation": [-10, 0, 0]
+				},
+				{
+					"name": "bone2",
+					"parent": "DecorB",
+					"pivot": [0, 27.09, -5.665],
+					"rotation": [0, 20, 0],
+					"cubes": [
+						{"origin": [-2.06, 24, -5.665], "size": [2.06, 4.12, 1.03], "uv": [44, 23]},
+						{"origin": [-4.12, 26.06, -5.665], "size": [2.06, 2.06, 1.03], "uv": [38, 0], "mirror": true}
+					]
+				},
+				{
+					"name": "bone3",
+					"parent": "DecorB",
+					"pivot": [0, 27.09, -5.665],
+					"rotation": [0, -20, 0],
+					"cubes": [
+						{"origin": [2.06, 26.06, -5.665], "size": [2.06, 2.06, 1.03], "uv": [38, 0]},
+						{"origin": [0, 24, -5.665], "size": [2.06, 4.12, 1.03], "uv": [17, 32]}
+					]
+				},
+				{
+					"name": "Horns",
+					"parent": "head",
+					"pivot": [0, 24, 0]
+				},
+				{
+					"name": "HA",
+					"parent": "Horns",
+					"pivot": [4.12, 25.03, -3.09],
+					"rotation": [-25, 0, 52.5],
+					"cubes": [
+						{"origin": [2.06, 25.03, -3.09], "size": [2.06, 2.06, 2.06], "uv": [61, 0]},
+						{"origin": [2.0675, 26.5825, -3.0825], "size": [2.045, 4.105, 2.045], "inflate": -0.25, "uv": [10, 83], "mirror": true}
+					]
+				},
+				{
+					"name": "HA2",
+					"parent": "Horns",
+					"pivot": [4.12, 28.12, -3.09],
+					"rotation": [-25, 0, 52.5],
+					"cubes": [
+						{"origin": [2.06, 28.12, -3.09], "size": [2.06, 2.06, 2.06], "uv": [61, 0]},
+						{"origin": [2.0675, 29.1575, -3.0825], "size": [2.045, 5.135, 2.045], "inflate": -0.25, "uv": [36, 39], "mirror": true}
+					]
+				},
+				{
+					"name": "HB",
+					"parent": "Horns",
+					"pivot": [-4.12, 25.03, -2.06],
+					"rotation": [-25, 0, -52.5],
+					"cubes": [
+						{"origin": [-4.12, 25.03, -3.09], "size": [2.06, 2.06, 2.06], "uv": [61, 0], "mirror": true},
+						{"origin": [-4.1125, 26.5825, -3.0825], "size": [2.045, 4.105, 2.045], "inflate": -0.25, "uv": [10, 83]}
+					]
+				},
+				{
+					"name": "HB2",
+					"parent": "Horns",
+					"pivot": [-4.12, 28.12, -2.06],
+					"rotation": [-25, 0, -52.5],
+					"cubes": [
+						{"origin": [-4.12, 28.12, -3.09], "size": [2.06, 2.06, 2.06], "uv": [61, 0], "mirror": true},
+						{"origin": [-4.1125, 29.1575, -3.0825], "size": [2.045, 5.135, 2.045], "inflate": -0.25, "uv": [36, 39]}
+					]
+				},
+				{
+					"name": "WyvernHead",
+					"parent": "head",
+					"pivot": [0, 31.21, 0],
+					"rotation": [5, 0, 0],
+					"cubes": [
+						{"origin": [-3.0915, 31.2085, -1.804], "size": [6.183, 7.213, 9.273], "inflate": 0.05, "uv": [23, 23]},
+						{"origin": [-2.575, 33.27, -10.0425], "size": [5.15, 5.15, 9.27], "uv": [17, 39]},
+						{"origin": [-2.06, 31.21, -10.0425], "size": [4.12, 2.06, 8.24], "uv": [0, 48]}
+					]
+				},
+				{
+					"name": "SkullBones",
+					"parent": "WyvernHead",
+					"pivot": [0, -3.81, 0]
+				},
+				{
+					"name": "SBA",
+					"parent": "SkullBones",
+					"pivot": [-3.09, 34.3, 2.06],
+					"rotation": [0, -20, 0],
+					"cubes": [
+						{"origin": [-3.0912, 31.2088, -2.0612], "size": [4.1224, 7.2124, 9.2724], "inflate": 0.04, "pivot": [-3.09, 36.36, 2.06], "rotation": [0, -2.5, 0], "uv": [0, 32]}
+					]
+				},
+				{
+					"name": "SBAHA",
+					"parent": "SBA",
+					"pivot": [-3.09, 38.42, 1.8025],
+					"rotation": [22.5, 5, 0],
+					"cubes": [
+						{"origin": [-2.8325, 36.1025, 6.18], "size": [2.06, 2.06, 6.18], "uv": [0, 74]},
+						{"origin": [-2.84, 36.095, 2.0525], "size": [2.075, 2.075, 4.135], "inflate": 0.25, "uv": [60, 79], "mirror": true}
+					]
+				},
+				{
+					"name": "SBHAB",
+					"parent": "SBA",
+					"pivot": [-3.09, 33.27, 3.605],
+					"rotation": [5, -20, 0],
+					"cubes": [
+						{"origin": [-2.84, 32.2325, 3.855], "size": [2.075, 2.075, 3.105], "inflate": 0.25, "uv": [81, 80], "mirror": true},
+						{"origin": [-2.8325, 32.24, 5.9225], "size": [2.06, 2.06, 6.18], "uv": [0, 74]}
+					]
+				},
+				{
+					"name": "SBB",
+					"parent": "SkullBones",
+					"pivot": [3.09, 34.3, 2.06],
+					"rotation": [0, 20, 0],
+					"cubes": [
+						{"origin": [-1.0312, 31.2088, -2.0612], "size": [4.1224, 7.2124, 9.2724], "inflate": 0.04, "pivot": [3.09, 36.36, 2.06], "rotation": [0, 2.5, 0], "uv": [24, 7]}
+					]
+				},
+				{
+					"name": "SBBHA",
+					"parent": "SBB",
+					"pivot": [3.09, 38.42, 1.8025],
+					"rotation": [22.5, -5, 0],
+					"cubes": [
+						{"origin": [0.7725, 36.1025, 6.18], "size": [2.06, 2.06, 6.18], "uv": [0, 74], "mirror": true},
+						{"origin": [0.765, 36.095, 2.0525], "size": [2.075, 2.075, 4.135], "inflate": 0.25, "uv": [60, 79]}
+					]
+				},
+				{
+					"name": "SBBHB",
+					"parent": "SBB",
+					"pivot": [3.09, 33.27, 3.605],
+					"rotation": [5, 20, 0],
+					"cubes": [
+						{"origin": [0.765, 32.2325, 3.855], "size": [2.075, 2.075, 3.105], "inflate": 0.25, "uv": [81, 80]},
+						{"origin": [0.7725, 32.24, 5.9225], "size": [2.06, 2.06, 6.18], "uv": [0, 74], "mirror": true}
+					]
+				}
+			]
+		}
+	]
+}

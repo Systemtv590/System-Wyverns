@@ -1,0 +1,36 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "new:potion_wyvern_slayer_1"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ADA",
+      "BSB",
+      "SRS"
+    ],
+    "key": {
+      "A": {
+        "item": "new:fire_wyvern_heart"
+      },
+      "B": {
+        "item": "new:fire_wyvern_eye"
+      },
+      "S": {
+        "item": "new:fire_wyvern_escame"
+      },
+      "D": {
+        "item": "new:wyvern_skull"
+      },
+      "R": {
+        "item": "minecraft:potion"
+      }
+    },
+    "result": {
+      "item": "new:potion_wyvern_slayer"
+    }
+  }
+}

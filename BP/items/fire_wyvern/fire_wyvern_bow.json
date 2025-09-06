@@ -1,0 +1,55 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:item": {
+   "description": {
+    "identifier": "new:fire_wyvern_bow",
+    "category": "items"
+  },
+  "components": {
+   "minecraft:use_animation": "bow",
+   "minecraft:display_name": {
+     "value": "Fire Wyvern Bow§9\n\nCan burn enemies\n+12 Ranged Damage"
+   },
+   "minecraft:icon": {
+    "texture": "fire_wyvern_bow"
+  },
+  "minecraft:repairable":{
+    "repair_items": [
+        {
+            "items":[
+                "new:fire_wyvern_escame"
+            ],
+            "repair_amount": "math.min(q.remaining_durability + c.other->q.remaining_durability + math.floor(q.max_durability /20), c.other->q.max_durability)"
+        }
+    ]
+  },
+  "minecraft:durability":{
+    "max_durability": 350
+  },
+  "minecraft:shooter": {
+    "max_draw_duration": 1,
+    "charge_on_draw": false,
+    "scale_power_by_draw_duration": true,
+    "ammunition": [
+      {
+        "item": "new:fire_wyvern_arrow",
+        "use_offhand": true,
+        "search_inventory": true,
+        "use_in_creative": true
+      }
+    ]
+  },
+  "minecraft:stacked_by_data": false,
+  "minecraft:max_stack_size": 1,
+  "minecraft:use_modifiers": {
+    "use_duration": 99999999,
+    "movement_modifier": 0.35
+  },
+  "minecraft:hand_equipped": true,
+  "minecraft:enchantable":{
+    "slot": "bow",
+    "value": 10
+  }
+}
+}
+}

@@ -1,0 +1,49 @@
+{
+  "format_version": "1.21.50",
+  "minecraft:item": {
+   "description": {
+    "identifier": "new:ground_wyvern_shield",
+    "menu_category": {
+      "category": "items"
+    }
+  },
+  "components": {
+    "minecraft:durability": {
+      "max_durability": 600
+    },
+    "minecraft:max_stack_size": 1,
+    "minecraft:display_name": {
+    },
+    "minecraft:repairable": {
+      "repair_items": [
+        {
+          "items":[
+            "new:ground_wyvern_escame"
+          ],
+          "repair_amount": 20
+        },
+        {
+          "items":[
+              "new:ground_wyvern_shield"
+          ],
+          "repair_amount": "math.min(q.remaining_durability + c.other->q.remaining_durability + math.floor(q.max_durability /20), c.other->q.max_durability)"
+        }
+      ]
+    },
+    "minecraft:tags": {
+      "tags": [
+        "template:durability",
+        "template:shield",
+        "stm:shield_custom",
+        "new:shield_custom"
+      ]
+    },
+    "minecraft:icon": "ground_wyvern_shield",
+    "minecraft:allow_off_hand": true,
+    "minecraft:custom_components": [
+      "template:unbreakable"
+    ]
+  }
+}
+}
+

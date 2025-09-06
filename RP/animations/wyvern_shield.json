@@ -1,0 +1,80 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.wyvern_shield.first_person": {
+			"loop": true,
+			"bones": {
+				"rightitem": {
+					"rotation": ["c.is_first_person ? 90 : 0", "c.is_first_person ? 50 : 0","c.is_first_person ? -40 : 0"],
+				    "position": [ " c.is_first_person ? 14 : 0", "c.is_first_person ? 8 : 0", "c.is_first_person ? 13 : 0"]
+				}
+			}
+		},
+		"animation.wyvern_shield.first_person.block": {
+			"loop": true,
+			"bones": {
+				"rightitem": {
+					"rotation": ["c.is_first_person ? 90 : 0", "c.is_first_person ? 50 : 0","c.is_first_person ? -40 : 0"],
+				    "position": [ " c.is_first_person ? 14 : 0", "c.is_first_person ? 5 : 0", "c.is_first_person ? 13 : 0"]
+				}
+			}
+		},
+		"animation.wyvern_shield.thierd_person": {
+			"loop": true,
+			"bones": {
+			    "rightitem": {
+			        "position": [ -3.5, 1, 14.5],
+					"rotation": [ 90, 0, 90]
+				}
+			}
+		},
+		"animation.wyvern_shield.thierd_person.block": {
+			"loop": true,
+			"bones": {
+			    "rightitem": {
+			        "position": [ -4, 2, 10],
+					"rotation": [ -90, 180, -90]
+				}
+			}
+		},
+
+
+
+		"animation.wyvern_shield.first_person_offhand": {
+			"loop": true,
+			"bones": {
+				"leftitem": {
+					"rotation": ["c.is_first_person ? 180 : 0", "c.is_first_person ? -5 : 0","c.is_first_person ? 180 : 0"],
+				    "position": [ " c.is_first_person ? -20 : 0", "c.is_first_person ? -20 : 0", "c.is_first_person ? 20 : 0"]
+				}
+			}
+		},
+		"animation.wyvern_shield.first_person.block_offhand": {
+			"loop": true,
+			"bones": {
+				"leftitem": {
+					"rotation": ["c.is_first_person ? 180 : 0", "c.is_first_person ? -5 : 0","c.is_first_person ? 180 : 0"],
+				    "position": [ " c.is_first_person ? -20 : 0", "c.is_first_person ? -16 : 0", "c.is_first_person ? 20 : 0"]
+				}
+			}
+		},
+		"animation.wyvern_shield.thierd_person_offhand": {
+			"loop": true,
+			"bones": {
+			    "leftitem": {
+			        "position": [ 3.5, 1, 14.5],
+					"rotation": [ 90, 0, -90]
+				}
+			}
+		},
+		"animation.wyvern_shield.thierd_person.block_offhand": {
+			"loop": true,
+			"bones": {
+			    "leftitem": {
+			        "position": [ 4, -2, 10],
+					"rotation": [ 90, 0, -90]
+				}
+			}
+		}
+	}
+}

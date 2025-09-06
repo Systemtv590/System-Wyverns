@@ -1,0 +1,12 @@
+{
+    "format_version": "1.10.0",
+    "animations": {
+        "animation.wyvern.death_time":{
+            "loop": true,
+            "animation_length": 5.1,
+            "timeline": {
+                "5": "/event entity @s wyvern_loot"
+            }
+        }
+    }
+}

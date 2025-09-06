@@ -1,0 +1,18 @@
+{
+  "format_version": "1.20.30",
+  "minecraft:item": {
+   "description": {
+    "identifier": "new:ground_wyvern_heart"
+    ,
+    "category": "equipment"
+  },
+  "components": {
+   "minecraft:max_stack_size": 1,
+   "minecraft:display_name": {},
+   "minecraft:icon": {
+    "texture": "ground_wyvern_heart"
+  },
+  "minecraft:allow_off_hand": false
+}
+}
+}

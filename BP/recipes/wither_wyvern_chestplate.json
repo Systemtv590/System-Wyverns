@@ -1,0 +1,30 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "new:wither_wyvern_helmet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "C C",
+      "ABA",
+      "A A"
+    ],
+    "key": {
+      "A": {
+        "item": "new:wither_wyvern_escame"
+      },
+      "B": {
+        "item": "new:wyvern_below_scale"
+      },
+      "C": {
+        "item": "new:wyvern_horns"
+      }
+    },
+    "result": {
+      "item": "new:wither_wyvern_helmet"
+    }
+  }
+}
